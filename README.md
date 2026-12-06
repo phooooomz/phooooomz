@@ -40,5 +40,8 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=phooooomz&show_icons=true&theme=tokyonight" alt="สถิติ GitHub" />
+  <img src="https://streak-stats.demolab.com?user=phooooomz&theme=tokyonight" alt="สถิติ GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=phooooomz&theme=tokyonight" alt="รายละเอียดโปรไฟล์ GitHub" />
 </p>
