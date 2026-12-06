@@ -1,32 +1,32 @@
-<h1 align="center">Hi, I'm pp (Phoom) 👋</h1>
+<h1 align="center">เฮ้้โลวโบร เลา ภูมิ 🖕🏻</h1>
 <p align="center">
-  <b>Mobile-First Developer • Web & Serverless Builder • Android Modder</b>
+  <b>นักวิจัยอุปกรณ์อิเล็กทรอนิกส์ • สร้างเว็บและระบบต่อมไร้ท่อ • ปรับแต่งระบบจูนมือถือ</b>
 </p>
 
 ---
 
-### 🧑‍💻 About Me
-- 📱 **Mobile-First Workflow:** พัฒนาโปรเจกต์ เขียนสคริปต์ และจัดการ Git ผ่าน Android (Termux) เป็นหลัก
-- 🌐 **Web & Serverless:** สร้างเว็บอินเทอร์เฟซด้วย **HTML / CSS / JavaScript** และระบบหลังบ้านบน **Cloudflare Workers & KV**
-- 🤖 **Automation & Tools:** พัฒนาบอทและสคริปต์อัตโนมัติด้วย **Python** รวมถึงเครื่องมือตรวจสอบเครือข่ายแบบเรียลไทม์
-- 🎨 **UI & Customization:** ชอบดีไซน์โทนมืด (Dark Mode / Slate Grey) และสไตล์ Glassmorphism
+### 🤓 About me
+- 📱 **ทำทุกอย่างผ่านมือถือเป็นหลัก:** พัฒนาโปรเจกต์ เขียนสคริปต์ และจัดการ โค้ดผ่านTermux
+- 🌐 **พัฒนาเว็บและระบบหลังบ้าน:** สร้างหน้าเว็บด้วย **HTML / CSS / JavaScript** และเชื่อมต่อระบบหลังบ้านผ่าน **Cloudflare & Github**
+- 🤖 **ระบบอัตโนมัติและเครื่องมือ:** เขียนบอทและสคริปต์ด้วย **Python** รวมถึงก็อปปี้ผลงานคนอื่นด้วยAi
+- 🎨 **งานออกแบบหน้าตาแอปและเว็บ:** ชอบสไตล์มินิทอล (minimal)
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Tools
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnu-bash&logoColor=white" />
 </p>
 
 ---
 
-### 🔗 Connect with Me
+### 🔗 Contact with me
 <p>
   <a href="https://instagram.com/ppppphhhhho0o0o0o0o0mmmmm" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
@@ -40,5 +40,5 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=phooooomz&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=phooooomz&show_icons=true&theme=tokyonight" alt="สถิติ GitHub" />
 </p>
